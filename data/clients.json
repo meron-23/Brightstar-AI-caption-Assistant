@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Glow Salon",
+    "industry": "Beauty",
+    "audience": "Women 20-40",
+    "brand_voice": "Luxurious, Friendly, Confident",
+    "content_strategy": "Haircare tips, transformations, promotions",
+    "platforms": [
+      "Instagram",
+      "Facebook"
+    ]
+  },
+  {
+    "name": "FitLife Gym",
+    "industry": "Fitness",
+    "audience": "Young professionals",
+    "brand_voice": "Energetic, Motivational",
+    "content_strategy": "Workout tips, member success stories, promotions",
+    "platforms": [
+      "Instagram",
+      "TikTok"
+    ]
+  },
+  {
+    "name": "Coffee Corner",
+    "industry": "Coffee Shop",
+    "audience": "Local community and remote workers",
+    "brand_voice": "Warm, Casual, Community-focused",
+    "content_strategy": "Product highlights, customer stories, seasonal drinks",
+    "platforms": [
+      "Instagram",
+      "Facebook"
+    ]
+  },
+  {
+    "name": "test",
+    "industry": "test",
+    "audience": "test",
+    "brand_voice": "test",
+    "content_strategy": "test",
+    "platforms": [
+      "Instagram"
+    ]
+  }
+]
